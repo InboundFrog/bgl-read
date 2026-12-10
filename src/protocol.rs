@@ -1624,10 +1624,10 @@ mod tests {
     // serial format, the config string layout and the annotation variants.
 
     /// Real device serial format: leading model digits, then one uppercase letter as a separator.
-    /// "7802H7001396" → strip "7802" + "H" → "7001396"
+    /// "7802H1234567" → strip "7802" + "H" → "1234567"
     #[test]
     fn serial_real_device_format() {
-        assert_eq!(parse_serial("7802H7001396"), "7001396");
+        assert_eq!(parse_serial("7802H1234567"), "1234567");
     }
 
     /// Real device config string: U=1 (mmol/L), V=06333.
