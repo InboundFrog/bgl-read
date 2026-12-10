@@ -285,7 +285,7 @@ This comes from a USB capture (2026-03-18):
 - All frames terminated with **ETB** (`0x17`), never ETX
 - The **H record spans 3 HID packets** (about 143 bytes in total). Each P and R
   record fits in one packet
-- Serial string format: `7802H7001396` → strip `7802` + `H` → serial `7001396`
+- Serial string format: `7802H1234567` → strip `7802` + `H` → serial `1234567`
 - The marker field is almost always `T0/M0` (no context). `A/T0/M0` (post-meal)
   appears now and then
 - The capture has no `>` or `<` flags in 800 readings. This fits the wide
